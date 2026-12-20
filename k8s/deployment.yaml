@@ -20,7 +20,7 @@ spec:
     spec:
       containers:
         - name: web
-          image: docker.io/VOTRE_UTILISATEUR/meetup-app:latest
+          image: docker.io/lina77b/meetup-app:latest
           ports:
             - containerPort: TODO
           # TODO (étape 5) : readinessProbe et livenessProbe HTTP sur /health, port 8000
